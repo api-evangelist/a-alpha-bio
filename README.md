@@ -66,7 +66,7 @@
 
 A-Alpha Bio is a Seattle biotechnology company, founded in 2017 out of the University of Washington's Institute for Protein Design and Center for Synthetic Biology, that measures, predicts and engineers protein-protein interactions. Its experimental platform AlphaSeq reprograms yeast mating to quantify millions of protein-protein binding affinities in a single experiment, and its computational platform AlphaBind is a domain-specific deep-learning model trained on hundreds of millions of those affinity measurements to predict and optimize antibody-antigen binding from sequence. In July 2026 the company launched Atlas, a web platform and data ecosystem that publishes ML-ready protein interaction "Data Blocks" for licensing, custom on-demand data generation, and a quarterly-release Atlas Consortium whose founding members include GSK, Boltz, Cradle and Dyno Therapeutics. Atlas is backed by a public HTTP API — the Data Product API at api.atlas.aalphabio.com — which serves dataset discovery, dataset metadata and structured Data Cards anonymously, and gates CSV data, CSV schemas and structure (.cif) files behind a bearer token issued through AWS Cognito sign-in.
 
-**Areas:** protein-interactions · Biotechnology · Drug Discovery · Antibody Engineering · Synthetic Biology · Machine Learning · Training Data · Data Licensing · Life Sciences · Datasets · Protein Design · Bioinformatics
+**Areas:** Protein Interactions · Biotechnology · Drug Discovery · Antibody Engineering · Synthetic Biology · Machine Learning · Training Data · Data Licensing · Life Sciences · Datasets · Protein Design · Bioinformatics
 
 ## A-Alpha Bio on APIs.io
 
@@ -98,9 +98,9 @@ The data models the API reads and writes.
 
 Example requests and responses.
 
-- [A Alpha Bio Get Dataset Datacard Response](https://apis.io/examples/a-alpha-bio/a-alpha-bio-get-dataset-datacard-response/)
-- [A Alpha Bio Get Dataset Response](https://apis.io/examples/a-alpha-bio/a-alpha-bio-get-dataset-response/)
-- [A Alpha Bio List Datasets Response](https://apis.io/examples/a-alpha-bio/a-alpha-bio-list-datasets-response/)
+- [A-Alpha Bio Get Dataset Datacard Response](https://apis.io/examples/a-alpha-bio/a-alpha-bio-get-dataset-datacard-response/)
+- [A-Alpha Bio Get Dataset Response](https://apis.io/examples/a-alpha-bio/a-alpha-bio-get-dataset-response/)
+- [A-Alpha Bio List Datasets Response](https://apis.io/examples/a-alpha-bio/a-alpha-bio-list-datasets-response/)
 
 #### Collections (1)
 
@@ -112,14 +112,20 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [A Alpha Bio Atlas Datasets Overlay](https://apis.io/overlays/a-alpha-bio/a-alpha-bio-atlas-datasets-overlay/)
+- [A-Alpha Bio Atlas Datasets Overlay](https://apis.io/overlays/a-alpha-bio/a-alpha-bio-atlas-datasets-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [A-Alpha Bio API Rules](https://apis.io/rules/a-alpha-bio/a-alpha-bio-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [A Alpha Bio Authentication](https://apis.io/security/a-alpha-bio/a-alpha-bio-authentication/)
-- [A Alpha Bio Domain Security](https://apis.io/security/a-alpha-bio/a-alpha-bio-domain-security/)
+- [A-Alpha Bio Authentication](https://apis.io/security/a-alpha-bio/a-alpha-bio-authentication/)
+- [A-Alpha Bio Domain Security](https://apis.io/security/a-alpha-bio/a-alpha-bio-domain-security/)
 
 ## Where to find this API
 
@@ -135,16 +141,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.7** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 79.5 |
-| Contract quality | 55.4 |
-| Contract governance | 4.5 |
-| Operational transparency | 2.6 |
+| Discoverability | 75.0 |
+| Contract quality | 60.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 28.0 |
-| Access clarity | 21.1 |
+| Access clarity | 31.9 |
 
 **Agent readiness 27.1** — agent-aware
 
@@ -169,8 +175,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 18.4** — Health
+**Regulatory alignment 14.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/a-alpha-bio/](https://apis.io/providers/a-alpha-bio/).
 
